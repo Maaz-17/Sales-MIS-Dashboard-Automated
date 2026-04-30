@@ -1,8 +1,16 @@
 # Sales MIS Dashboard with Automation & Advanced Analytics
 
+## 📷 Dashboard Preview
+
+![Dashboard](dashboard.png)
+
+---
+
 ## 📊 Project Overview
 
-This project is an end-to-end Sales Management Information System (MIS) Dashboard designed to analyze sales performance, track targets, and automate reporting.
+This project is an end-to-end Sales Management Information System (MIS) Dashboard designed to analyze sales performance, track targets, and automate reporting. It enables data-driven decision-making by integrating Excel automation with interactive Power BI visualizations.
+
+---
 
 ## ⚙️ Tools Used
 
@@ -10,6 +18,8 @@ This project is an end-to-end Sales Management Information System (MIS) Dashboar
 * Power BI
 * VBA (Automation)
 * Power Query & Power Pivot
+
+---
 
 ## 🚀 Features
 
@@ -19,6 +29,8 @@ This project is an end-to-end Sales Management Information System (MIS) Dashboar
 * KPI Metrics (Sales, Profit, Target, Achievement %)
 * Interactive Filtering (Region, Month, Category)
 
+---
+
 ## 🔄 Workflow
 
 1. Add new sales data in Excel
@@ -26,11 +38,21 @@ This project is an end-to-end Sales Management Information System (MIS) Dashboar
 3. Refresh Power BI dashboard
 4. Analyze insights
 
+---
+
 ## 📁 Files Included
 
 * Excel Dashboard (.xlsm)
 * Power BI Dashboard (.pbix)
 * Generated MIS Report (.pdf)
+
+---
+
+## 💡 Key Achievement
+
+Built an automated MIS reporting system that reduces manual reporting effort and enables faster, more accurate business insights.
+
+---
 
 ## 📌 Key Insights
 
@@ -39,6 +61,8 @@ This project is an end-to-end Sales Management Information System (MIS) Dashboar
 * Performance improves in Q4
 * Some categories show low profit margins
 
+---
+
 ## 👨‍💻 Author
 
-Mohammed Maaz
+**Mohammed Maaz**
